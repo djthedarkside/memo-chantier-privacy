@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Politique de confidentialité / Privacy Policy — Mémo Chantier (application mobile hors ligne pour artisans).">
+  <title>Politique de confidentialité — Mémo Chantier</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2640'/%3E%3Cpath d='M18 33l9 9 19-20' fill='none' stroke='%23E07B10' stroke-width='7' stroke-linecap='square' stroke-linejoin='miter'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --navy: #0F2640;
+      --navy-dark: #0A1B2E;
+      --orange: #E07B10;
+      --orange-soft: #FEF3C7;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --text: #0F172A;
+      --text-muted: #64748B;
+      --text-body: #334155;
+      --placeholder-bg: #FFF7ED;
+      --placeholder-border: #FDBA74;
+      --placeholder-text: #9A3412;
+      --radius: 16px;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-body);
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .site-header {
+      background: linear-gradient(135deg, var(--navy) 0%, var(--navy-dark) 100%);
+      color: #FFFFFF;
+      padding: 28px 20px 34px;
+      border-bottom: 4px solid var(--orange);
+    }
+
+    .header-inner {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .top-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 22px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: #FFFFFF;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .brand-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      line-height: 1.2;
+    }
+
+    .brand-sub {
+      font-size: 0.78rem;
+      color: #CBD5E1;
+      margin-top: 2px;
+    }
+
+    .lang-switch {
+      display: inline-flex;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 999px;
+      padding: 4px;
+      gap: 4px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: #E2E8F0;
+      font-family: inherit;
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 8px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.18s ease, color 0.18s ease;
+      min-height: 36px;
+    }
+
+    .lang-btn:hover {
+      color: #FFFFFF;
+      background: rgba(255, 255, 255, 0.12);
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--orange);
+      color: #FFFFFF;
+    }
+
+    .lang-btn:focus-visible {
+      outline: 2px solid #FFFFFF;
+      outline-offset: 2px;
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.6rem, 4vw, 2.15rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+      color: #FFFFFF;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-size: 0.9rem;
+      color: #CBD5E1;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      background: rgba(224, 123, 16, 0.2);
+      color: #FDE68A;
+      border: 1px solid rgba(224, 123, 16, 0.45);
+    }
+
+    main {
+      max-width: 820px;
+      margin: -18px auto 48px;
+      padding: 0 16px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+
+    .intro-card {
+      border-top: 3px solid var(--navy);
+    }
+
+    .publisher-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 12px;
+      background: #F1F5F9;
+      border: 1px solid var(--border);
+      font-size: 0.95rem;
+    }
+
+    .publisher-box strong {
+      color: var(--text);
+    }
+
+    .placeholder {
+      display: inline-block;
+      background: var(--placeholder-bg);
+      color: var(--placeholder-text);
+      border: 1px dashed var(--placeholder-border);
+      border-radius: 6px;
+      padding: 0 6px;
+      font-size: 0.9em;
+      font-weight: 600;
+    }
+
+    .card h2 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--text);
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      line-height: 1.35;
+    }
+
+    .section-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: #EFF6FF;
+      color: var(--navy);
+      font-size: 0.85rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    li strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--navy);
+      font-weight: 600;
+      text-decoration: underline;
+      text-decoration-color: rgba(15, 38, 64, 0.35);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--orange);
+      text-decoration-color: var(--orange);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88em;
+      background: #F1F5F9;
+      color: var(--navy);
+      padding: 2px 6px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+    }
+
+    .highlights {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+
+    .highlight-item {
+      padding: 12px 14px;
+      border-radius: 12px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      font-size: 0.88rem;
+      color: var(--text);
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .highlight-item span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .contact-card {
+      background: #F1F5F9;
+      border-color: #CBD5E1;
+      text-align: center;
+      padding: 24px;
+    }
+
+    .contact-card h2 {
+      justify-content: center;
+    }
+
+    .email-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+      padding: 12px 22px;
+      border-radius: 12px;
+      background: var(--navy);
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+      transition: background-color 0.18s ease;
+      word-break: break-all;
+    }
+
+    .email-btn:hover {
+      background: var(--orange);
+      color: #FFFFFF;
+      text-decoration: none;
+    }
+
+    .site-footer {
+      max-width: 820px;
+      margin: 0 auto 40px;
+      padding: 0 16px;
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--text-muted);
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 640px) {
+      .site-header {
+        padding: 22px 16px 30px;
+      }
+
+      .card {
+        padding: 18px 16px;
+      }
+
+      .highlights {
+        grid-template-columns: 1fr;
+      }
+
+      .lang-btn {
+        padding: 8px 13px;
+      }
+    }
+
+    @media print {
+      .lang-switch {
+        display: none;
+      }
+      .site-header {
+        background: #FFFFFF;
+        color: #000000;
+        border-bottom: 2px solid #0F2640;
+      }
+      .brand-sub, .hero h1, .meta-row {
+        color: #000000;
+      }
+      .card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      .placeholder {
+        background: none;
+        color: #000000;
+        border-color: #999999;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="top-bar">
+        <div class="brand">
+          <div class="brand-icon" aria-hidden="true">
+            <svg width="26" height="26" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M44 12a12 12 0 0 0-11.3 15.9L14.5 46.1a5 5 0 0 0 7.1 7.1l18.2-18.2A12 12 0 0 0 55.7 23.7l-7.2 7.2-7.8-2.6-2.6-7.8L45.3 13A12 12 0 0 0 44 12z" stroke="#FFFFFF" stroke-width="4" stroke-linejoin="round"/>
+              <path d="M18 18l8 8 16-18" stroke="#E07B10" stroke-width="6.5" stroke-linecap="square" stroke-linejoin="miter"/>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-name">Mémo Chantier</div>
+            <div class="brand-sub" data-lang-text="fr">Application mobile hors ligne</div>
+            <div class="brand-sub" data-lang-text="en" hidden>Offline-first mobile app</div>
+          </div>
+        </div>
+
+        <div class="lang-switch" role="group" aria-label="Langue / Language">
+          <button type="button" class="lang-btn" id="btn-fr" aria-pressed="true" onclick="setLang('fr')">Français</button>
+          <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+        </div>
+      </div>
+
+      <div class="hero" id="hero-fr">
+        <h1>Politique de confidentialité</h1>
+        <div class="meta-row">
+          <span>Dernière mise à jour : 23 décembre 2026</span>
+          <span class="pill">100 % local • Sans publicité</span>
+        </div>
+      </div>
+
+      <div class="hero" id="hero-en" hidden>
+        <h1>Privacy Policy</h1>
+        <div class="meta-row">
+          <span>Last updated: December 23, 2026</span>
+          <span class="pill">Local-first • No ads</span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===================== VERSION FRANÇAISE ===================== -->
+    <div id="content-fr" lang="fr">
+      <section class="card intro-card">
+        <p>La présente politique de confidentialité explique comment l’application mobile <strong>Mémo Chantier</strong> (ci-après « l’Application ») traite les informations lorsque vous l’utilisez.</p>
+
+        <div class="publisher-box">
+          <strong>Éditeur / Contact :</strong><br>
+          <span class="placeholder">[Votre nom complet ou dénomination sociale]</span><br>
+          <span class="placeholder">[Votre ville / pays, ex. Belgique]</span><br>
+          E-mail : <a href="mailto:contact.memochantier@gmail.com">contact.memochantier@gmail.com</a>
+        </div>
+
+        <div class="highlights">
+          <div class="highlight-item">
+            Fonctionnement hors ligne
+            <span>Données conservées sur votre appareil (SQLite).</span>
+          </div>
+          <div class="highlight-item">
+            Zéro compte obligatoire
+            <span>Aucun serveur cloud éditeur en version 1.</span>
+          </div>
+          <div class="highlight-item">
+            Sans publicité
+            <span>Aucune revente de données personnelles.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">1</span> Principe général : fonctionnement local (hors ligne)</h2>
+        <p>En version 1, <strong>Mémo Chantier fonctionne localement sur votre appareil</strong> (base de données SQLite locale) et ne nécessite <strong>aucune création de compte cloud</strong>.</p>
+        <p>L’éditeur ne collecte, ne stocke et ne transfère <strong>pas</strong> vos fiches clients, vos chantiers, vos heures de travail, vos photos, vos notes vocales ni vos lots de facturation vers ses propres serveurs.</p>
+        <p>Nous n’affichons <strong>aucune publicité</strong> et ne revendons aucune donnée personnelle.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">2</span> Données enregistrées localement sur votre appareil</h2>
+        <p>Toutes les informations que vous saisissez dans l’Application restent stockées exclusivement dans la mémoire locale de votre téléphone ou tablette :</p>
+        <ul>
+          <li><strong>Profil utilisateur (local) :</strong> langue choisie, nom, prénom, et de manière facultative nom de société, numéro de TVA, date de naissance et adresse e-mail.</li>
+          <li><strong>Clients :</strong> nom, type (particulier ou professionnel), pays, numéro de TVA (si professionnel), adresse, numéros de téléphone, adresse e-mail, codes d’accès (ex. portail, alarme) et notes libres.</li>
+          <li><strong>Chantiers, matériel et agenda :</strong> interventions, heures prévues et heures prestées (pointage), matériel installé, listes « À prendre » et stock camionnette, rendez-vous, tâches privées et rappels.</li>
+          <li><strong>Suivi de facturation :</strong> statuts des lots (à facturer, facturé en attente, payé), références de facture, notes et dates.</li>
+          <li><strong>Médias :</strong> photos prises ou sélectionnées et notes vocales enregistrées depuis l’Application.</li>
+          <li><strong>Sauvegardes manuelles (ZIP) :</strong> si vous utilisez la fonction d’export ZIP, l’archive est générée localement afin que vous puissiez la conserver ou la partager par vos propres moyens.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">3</span> Autorisations utilisées par l’Application</h2>
+        <p>L’Application peut demander l’accès à certaines fonctions de votre appareil uniquement lorsque vous utilisez la fonctionnalité associée :</p>
+        <ul>
+          <li><strong>Appareil photo et galerie :</strong> pour prendre ou joindre des photos à un chantier (stockées localement).</li>
+          <li><strong>Microphone :</strong> pour enregistrer des notes vocales liées à un chantier (stockées localement).</li>
+          <li><strong>Notifications locales :</strong> pour afficher des rappels (ex. récapitulatif camionnette du soir, relances d’heures pour la version Pro). Ces notifications sont planifiées directement sur votre appareil.</li>
+          <li><strong>Presse-papiers :</strong> uniquement lorsque vous appuyez sur un bouton de copie (ex. numéro de TVA ou code d’accès).</li>
+          <li><strong>Fichiers / stockage / partage :</strong> uniquement pour exporter ou restaurer une sauvegarde locale ZIP.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">4</span> Achats intégrés et services tiers (abonnements Pro)</h2>
+        <p>Pour gérer les abonnements <strong>Pro</strong> sans créer de compte utilisateur interne, l’Application utilise :</p>
+        <ul>
+          <li><strong>Google Play Billing</strong> (Android) ou <strong>Apple In-App Purchase</strong> (iOS) pour le traitement des paiements.</li>
+          <li><strong>RevenueCat</strong> (<code>react-native-purchases</code>) pour vérifier de manière technique et sécurisée la validité de votre abonnement et activer les fonctionnalités Pro.</li>
+        </ul>
+        <p style="margin-top: 12px;">Dans ce cadre, des identifiants techniques anonymisés liés à l’achat et à l’appareil peuvent être traités par ces prestataires conformément à leurs propres politiques de confidentialité. Ces prestataires n’ont <strong>aucun accès</strong> à vos clients, chantiers, photos, vocaux ou notes.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">5</span> Liens vers des applications tierces</h2>
+        <p>Lorsque vous appuyez sur un raccourci externe depuis une fiche client (<strong>Waze</strong>, <strong>Téléphone</strong>, <strong>E-mail</strong>), l’Application ouvre l’application tierce correspondante installée sur votre appareil. L’utilisation de ces services relève de leurs propres conditions et politiques de confidentialité.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">6</span> Sécurité et responsabilité de l’utilisateur</h2>
+        <ul>
+          <li>Vos données métier étant stockées localement, leur protection dépend notamment de la sécurité de votre appareil (code PIN, empreinte, Face ID, chiffrement système).</li>
+          <li>Si vous choisissez d’enregistrer des informations sensibles (comme des codes d’alarme ou de portail) ou d’exporter une sauvegarde ZIP vers un espace externe, veillez à protéger l’accès à votre téléphone et à vos fichiers de sauvegarde.</li>
+          <li>Lorsque vous enregistrez les coordonnées de vos propres clients dans l’Application, vous agissez généralement en tant que responsable du traitement de votre carnet professionnel et il vous appartient de respecter la réglementation applicable (notamment le RGPD dans l’Espace économique européen).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">7</span> Conservation, modification et suppression des données</h2>
+        <ul>
+          <li><strong>Données locales :</strong> conservées sur votre appareil tant que vous ne les supprimez pas. Vous pouvez modifier ou supprimer chaque fiche directement dans l’Application, ou effacer l’ensemble des données locales en vidant le stockage de l’Application ou en la désinstallant (pensez à effectuer une sauvegarde ZIP au préalable si nécessaire).</li>
+          <li><strong>Abonnements et données techniques associées :</strong> vous pouvez gérer ou résilier votre abonnement depuis les paramètres de votre compte Google Play ou App Store. Pour toute question ou demande relative aux identifiants techniques liés aux achats, contactez-nous à <a href="mailto:contact.memochantier@gmail.com">contact.memochantier@gmail.com</a>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">8</span> Public concerné</h2>
+        <p>Mémo Chantier est un outil professionnel destiné aux adultes (artisans et indépendants). L’Application ne cible pas les enfants de moins de 13 ans et ne collecte pas sciemment de données personnelles auprès de mineurs.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">9</span> Modifications de cette politique</h2>
+        <p>Si de nouvelles fonctionnalités impliquant un serveur distant ou un traitement automatisé (ex. dictée vocale par IA ou synchronisation cloud optionnelle) sont ajoutées dans une future version, la présente politique sera mise à jour avant leur mise en service.</p>
+      </section>
+
+      <section class="card contact-card">
+        <h2><span class="section-num">10</span> Contact</h2>
+        <p>Pour toute question relative à la confidentialité ou à vos données :</p>
+        <a class="email-btn" href="mailto:contact.memochantier@gmail.com">contact.memochantier@gmail.com</a>
+      </section>
+    </div>
+
+    <!-- ===================== ENGLISH VERSION ===================== -->
+    <div id="content-en" lang="en" hidden>
+      <section class="card intro-card">
+        <p>This Privacy Policy explains how the <strong>Mémo Chantier</strong> mobile application ("the App") handles information when you use it.</p>
+
+        <div class="publisher-box">
+          <strong>Publisher / Contact:</strong><br>
+          <span class="placeholder">[Your full name or company name]</span><br>
+          <span class="placeholder">[Your city / country, e.g., Belgium]</span><br>
+          Email: <a href="mailto:contact.memochantier@gmail.com">contact.memochantier@gmail.com</a>
+        </div>
+
+        <div class="highlights">
+          <div class="highlight-item">
+            Offline-first design
+            <span>Data stays on your device (local SQLite).</span>
+          </div>
+          <div class="highlight-item">
+            No account required
+            <span>No publisher cloud servers in Version 1.</span>
+          </div>
+          <div class="highlight-item">
+            No advertisements
+            <span>No sale of personal data.</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">1</span> Local-First Principle (Offline by Default)</h2>
+        <p>In Version 1, <strong>Mémo Chantier operates locally on your device</strong> using an on-device SQLite database and requires <strong>no cloud account</strong>.</p>
+        <p>The publisher does not collect, store, or transmit your client records, jobsites, work hours, photos, voice notes, or billing batches to its own servers.</p>
+        <p>The App displays <strong>no advertisements</strong> and does not sell personal data.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">2</span> Data Stored Locally on Your Device</h2>
+        <p>All content you enter remains stored exclusively on your phone or tablet:</p>
+        <ul>
+          <li><strong>Local profile:</strong> selected language, first and last name, and optionally company name, VAT number, date of birth, and email address.</li>
+          <li><strong>Clients:</strong> name, type (individual or business), country, VAT number (if business), address, phone numbers, email, access codes (e.g., gate, alarm), and notes.</li>
+          <li><strong>Jobsites, materials &amp; schedule:</strong> interventions, planned and worked hours (time tracking), installed materials, "to bring" checklists and van stock, appointments, private events, and reminders.</li>
+          <li><strong>Billing tracking:</strong> batch statuses (to bill, billed/pending, paid), invoice references, notes, and dates.</li>
+          <li><strong>Media:</strong> photos taken or selected and voice notes recorded within the App.</li>
+          <li><strong>Manual backups (ZIP):</strong> when you run a ZIP export, the archive is generated locally for you to store or share at your discretion.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">3</span> Device Permissions</h2>
+        <p>The App requests device permissions only when you use the related feature:</p>
+        <ul>
+          <li><strong>Camera &amp; photo library:</strong> to capture or attach jobsite photos (stored locally).</li>
+          <li><strong>Microphone:</strong> to record jobsite voice notes (stored locally).</li>
+          <li><strong>Local notifications:</strong> to trigger reminders (e.g., evening van checklist, Pro hour reminders) scheduled directly on your device.</li>
+          <li><strong>Clipboard:</strong> only when you tap a copy button (e.g., VAT number or access code).</li>
+          <li><strong>Files / storage / sharing:</strong> only to export or restore a local ZIP backup.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">4</span> In-App Purchases &amp; Third-Party Services (Pro Subscription)</h2>
+        <p>To manage <strong>Pro</strong> subscriptions without requiring a custom user account, the App uses:</p>
+        <ul>
+          <li><strong>Google Play Billing</strong> (Android) or <strong>Apple In-App Purchase</strong> (iOS) to process payments.</li>
+          <li><strong>RevenueCat</strong> (<code>react-native-purchases</code>) to validate your subscription status and unlock Pro features.</li>
+        </ul>
+        <p style="margin-top: 12px;">These providers may process anonymized purchase and technical identifiers under their own privacy policies. They do <strong>not</strong> receive access to your clients, jobsites, photos, voice notes, or job notes.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">5</span> External App Links</h2>
+        <p>When you tap an external shortcut on a client profile (<strong>Waze</strong>, <strong>Phone</strong>, <strong>Email</strong>), the App launches the corresponding app installed on your device. Those third-party services are governed by their own privacy policies.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">6</span> Security &amp; User Responsibility</h2>
+        <ul>
+          <li>Because your business data stays on your device, protection depends largely on your device security (PIN, biometrics, system encryption).</li>
+          <li>If you store sensitive information (such as gate or alarm codes) or export ZIP backups outside the App, keep your device and backup files protected.</li>
+          <li>If you enter your own clients’ contact details into the App, you generally act as the controller of your local business records and are responsible for complying with applicable privacy laws (such as GDPR in the EEA).</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">7</span> Data Retention &amp; Deletion</h2>
+        <ul>
+          <li><strong>Local data:</strong> remains on your device until you edit or delete it inside the App, clear the App’s storage, or uninstall the App (back up to ZIP first if you wish to keep a copy).</li>
+          <li><strong>Subscriptions &amp; purchase identifiers:</strong> manage or cancel subscriptions via your Google Play or App Store account settings. For questions regarding purchase-related technical identifiers, email <a href="mailto:contact.memochantier@gmail.com">contact.memochantier@gmail.com</a>.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">8</span> Children’s Privacy</h2>
+        <p>Mémo Chantier is a professional tool intended for adult tradespeople. It is not directed at children under 13 and does not knowingly collect personal information from children.</p>
+      </section>
+
+      <section class="card">
+        <h2><span class="section-num">9</span> Changes to This Policy</h2>
+        <p>If future versions introduce optional server-based or automated features (such as AI voice dictation or cloud team sync), this policy will be updated before those features are enabled.</p>
+      </section>
+
+      <section class="card contact-card">
+        <h2><span class="section-num">10</span> Contact</h2>
+        <p>For any privacy-related questions, please contact:</p>
+        <a class="email-btn" href="mailto:contact.memochantier@gmail.com">contact.memochantier@gmail.com</a>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p id="footer-fr">© 2026 Mémo Chantier — Cette page n’utilise ni cookie, ni traceur, ni script externe.</p>
+    <p id="footer-en" hidden>© 2026 Mémo Chantier — This page uses no cookies, no trackers, and no external scripts.</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      var isEn = lang === 'en';
+      document.documentElement.lang = isEn ? 'en' : 'fr';
+      document.title = isEn
+        ? 'Privacy Policy — Mémo Chantier'
+        : 'Politique de confidentialité — Mémo Chantier';
+
+      document.getElementById('hero-fr').hidden = isEn;
+      document.getElementById('hero-en').hidden = !isEn;
+      document.getElementById('content-fr').hidden = isEn;
+      document.getElementById('content-en').hidden = !isEn;
+      document.getElementById('footer-fr').hidden = isEn;
+      document.getElementById('footer-en').hidden = !isEn;
+
+      document.getElementById('btn-fr').setAttribute('aria-pressed', String(!isEn));
+      document.getElementById('btn-en').setAttribute('aria-pressed', String(isEn));
+
+      var subNodes = document.querySelectorAll('[data-lang-text]');
+      for (var i = 0; i < subNodes.length; i++) {
+        subNodes[i].hidden = subNodes[i].getAttribute('data-lang-text') !== (isEn ? 'en' : 'fr');
+      }
+    }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get('lang');
+      var hash = window.location.hash.replace('#', '').toLowerCase();
+      if (qLang === 'en' || hash === 'en') {
+        setLang('en');
+      } else if (qLang === 'fr' || hash === 'fr') {
+        setLang('fr');
+      }
+    })();
+  </script>
+</body>
+</html>
